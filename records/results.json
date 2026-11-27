@@ -1,0 +1,46 @@
+{
+  "validation": {
+    "correct": 99,
+    "old": 98,
+    "wins": [
+      "validation-0edb7ecbb4dd054b"
+    ],
+    "losses": [],
+    "calls": 433,
+    "max_calls": 8,
+    "completions": 46,
+    "max_completions": 6,
+    "max_tokens": 70,
+    "repairs": 7,
+    "accepted": [
+      "validation-1b6e5a6dd2d6aa32",
+      "validation-f763b72754a444d8",
+      "validation-0edb7ecbb4dd054b"
+    ],
+    "cpu": {
+      "wall_seconds": 150.71345764410216,
+      "cpu_seconds": 518.918453,
+      "peak_rss_kib": 5290364,
+      "exit_code": 0
+    }
+  },
+  "test": {
+    "correct": 185,
+    "old": 185,
+    "wins": [],
+    "losses": [],
+    "calls": 884,
+    "max_calls": 8,
+    "completions": 138,
+    "max_completions": 6,
+    "max_tokens": 109,
+    "repairs": 5,
+    "accepted": [],
+    "cpu": {
+      "wall_seconds": 343.4645075069275,
+      "cpu_seconds": 1249.985072,
+      "peak_rss_kib": 5289312,
+      "exit_code": 0
+    }
+  }
+}

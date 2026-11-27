@@ -1,0 +1,46 @@
+{
+  "split": "train",
+  "dev_tasks": 97,
+  "selected_checkpoint": "epoch-2",
+  "selection_metric": "Three-instance score on the eligible train-dev tasks; ties prefer earlier epoch",
+  "epochs": [
+    {
+      "epoch": 1,
+      "eligible": 14,
+      "parent_correct": 0,
+      "correct": 0,
+      "fixed": 0,
+      "broken": 0,
+      "replacements": 0,
+      "generated_tokens_mean": 17.857142857142858,
+      "fixed_ids": []
+    },
+    {
+      "epoch": 2,
+      "eligible": 14,
+      "parent_correct": 0,
+      "correct": 2,
+      "fixed": 2,
+      "broken": 0,
+      "replacements": 3,
+      "generated_tokens_mean": 24.285714285714285,
+      "fixed_ids": [
+        "train-24c12ba31c45b3c1",
+        "train-b12bd9275e80db0b"
+      ]
+    },
+    {
+      "epoch": 3,
+      "eligible": 14,
+      "parent_correct": 0,
+      "correct": 1,
+      "fixed": 1,
+      "broken": 0,
+      "replacements": 2,
+      "generated_tokens_mean": 45.285714285714285,
+      "fixed_ids": [
+        "train-b12bd9275e80db0b"
+      ]
+    }
+  ]
+}
